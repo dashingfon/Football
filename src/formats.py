@@ -396,17 +396,19 @@ def apply_league_statistics(
 
         if "goal" in fixture_map:
             for goal in fixture_map["goal"]:
-                if goal["is_own_goal"]:
+                if goal["is_own_goal"] or goal["scorer"][:6] == "Keeper":
                     continue
                 player_map[goal["scorer"]].goals += 1
                 player_map[goal["scorer"]].goals_and_assists += 1
-                if "assist" in goal and goal["assist"] != "":
+                assist_preview = goal["assist"][:6]
+                if "assist" in goal and assist_preview not in {"", "Keeper"}:
                     player_map[goal["assist"]].assists += 1
                     player_map[goal["assist"]].goals_and_assists += 1
 
         if "yellow_card" in fixture_map:
             for yellow in fixture_map["yellow_card"]:
-                player_map[yellow["player"]].yellow_cards += 1
+                if yellow["player"][:6] != "Keeper":
+                    player_map[yellow["player"]].yellow_cards += 1
 
             team_map[fixture.home].yellow_cards += len(
                 [item for item in fixture_map["yellow_card"] if item["side"] == "h"]
@@ -417,7 +419,8 @@ def apply_league_statistics(
 
         if "red_card" in fixture_map:
             for red in fixture_map["red_card"]:
-                player_map[red["player"]].red_cards += 1
+                if red["player"][:6] != "Keeper":
+                    player_map[red["player"]].red_cards += 1
 
             team_map[fixture.home].red_cards += len(
                 [item for item in fixture_map["red_card"] if item["side"] == "h"]
@@ -1230,16 +1233,16 @@ if __name__ == "__main__":
 
     data = League.load(path)
 
-    # data.update_fixtures(fixtures=None, new_round=True, path=path)
+    data.update_fixtures(fixtures=None, new_round=True, path=path)
 
-    data.update_stats(path)
+    # data.update_stats(path)
 
-    data.build(
-        season=season,
-        season_path=path.parent,
-        team_logos=team_logos,
-        match_day_title=match_day_title,
-        root=root,
-        active="November 15, 2026",
-        buildpath=buildpath,
-    )
+    # data.build(
+    #     season=season,
+    #     season_path=path.parent,
+    #     team_logos=team_logos,
+    #     match_day_title=match_day_title,
+    #     root=root,
+    #     active="November 22, 2026",
+    #     buildpath=buildpath,
+    # )

@@ -68,7 +68,8 @@
         "Tiwatope",
         "Tm",
         "Sodiq",
-        "Solo B"
+        "Solo B",
+        "Kay"
       ]
     },
     {
@@ -6367,6 +6368,20 @@
         },
         {
           "name": "Oluwatobi",
+          "points": 0,
+          "played": 0,
+          "wins": 0,
+          "draws": 0,
+          "loses": 0,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Kay",
           "points": 0,
           "played": 0,
           "wins": 0,
