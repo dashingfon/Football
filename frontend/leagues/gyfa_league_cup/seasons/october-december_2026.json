@@ -4717,6 +4717,17 @@
         },
         {
           "fixture": "19",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Oluwatoyin",
+            "assist": "Perspex",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "19",
           "name": "yellow_card",
           "event": {
             "side": "h",
@@ -4774,17 +4785,6 @@
             "side": "a",
             "in": "Jojo",
             "out": "Bobby Kay"
-          }
-        },
-        {
-          "fixture": "19",
-          "name": "goal",
-          "event": {
-            "side": "a",
-            "scorer": "Perspex",
-            "assist": "Eheleodu",
-            "is_own_goal": false,
-            "is_penalty": false
           }
         },
         {
@@ -4899,8 +4899,8 @@
           },
           {
             "side": "a",
-            "scorer": "Perspex",
-            "assist": "Eheleodu",
+            "scorer": "Oluwatoyin",
+            "assist": "Perspex",
             "is_own_goal": false,
             "is_penalty": false
           },
@@ -15003,8 +15003,8 @@
           "wins": 3,
           "draws": 3,
           "loses": 2,
-          "goals": 7,
-          "assists": 5,
+          "goals": 6,
+          "assists": 6,
           "goals_and_assists": 12,
           "cleansheets": 0,
           "red_cards": 0,
@@ -15073,9 +15073,9 @@
           "wins": 3,
           "draws": 3,
           "loses": 2,
-          "goals": 1,
+          "goals": 2,
           "assists": 0,
-          "goals_and_assists": 1,
+          "goals_and_assists": 2,
           "cleansheets": 0,
           "red_cards": 0,
           "yellow_cards": 1
@@ -15928,8 +15928,8 @@
           "draws": 3,
           "loses": 2,
           "goals": 0,
-          "assists": 2,
-          "goals_and_assists": 2,
+          "assists": 1,
+          "goals_and_assists": 1,
           "cleansheets": 0,
           "red_cards": 0,
           "yellow_cards": 1
