@@ -5967,7 +5967,7 @@
     "24": {
       "home": "Abia Warriors",
       "away": "Shooting Stars",
-      "date": "2026-11-28T09:30:00",
+      "date": "2026-12-06T16:00:00",
       "seconds_duration": 240,
       "events": [],
       "map": {}
@@ -5975,7 +5975,7 @@
     "25": {
       "home": "Remo Stars",
       "away": "Rivers United",
-      "date": "2026-11-28T10:30:00",
+      "date": "2026-12-06T16:45:00",
       "seconds_duration": 240,
       "events": [],
       "map": {}
@@ -5983,7 +5983,7 @@
     "26": {
       "home": "Ikorodu United",
       "away": "Eyimba",
-      "date": "2026-11-28T11:30:00",
+      "date": "2026-12-06T17:30:00",
       "seconds_duration": 240,
       "events": [],
       "map": {}
@@ -5991,7 +5991,7 @@
     "27": {
       "home": "Shooting Stars",
       "away": "Ikorodu United",
-      "date": "2026-12-06T16:30:00",
+      "date": "2026-12-13T16:00:00",
       "seconds_duration": 240,
       "events": [],
       "map": {}
@@ -5999,7 +5999,7 @@
     "28": {
       "home": "Eyimba",
       "away": "Remo Stars",
-      "date": "2026-12-06T17:10:00",
+      "date": "2026-12-13T16:45:00",
       "seconds_duration": 240,
       "events": [],
       "map": {}
@@ -6007,7 +6007,7 @@
     "29": {
       "home": "Rivers United",
       "away": "Abia Warriors",
-      "date": "2026-12-06T17:50:00",
+      "date": "2026-12-13T17:30:00",
       "seconds_duration": 240,
       "events": [],
       "map": {}

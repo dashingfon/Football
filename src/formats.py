@@ -1218,8 +1218,8 @@ if __name__ == "__main__":
         "November 8, 2026": "Day 6",
         "November 15, 2026": "Day 7",
         "November 22, 2026": "Day 8",
-        "November 28, 2026": "Day 9",
-        "December 6, 2026": "Day 10",
+        "December 6, 2026": "Day 9",
+        "December 13, 2026": "Day 10",
     }
     team_logos = {
         "Eyimba": "eyimba.png",
@@ -1235,7 +1235,7 @@ if __name__ == "__main__":
 
     # data.update_fixtures(fixtures=None, new_round=True, path=path)
 
-    data.update_stats(path)
+    # data.update_stats(path)
 
     data.build(
         season=season,
