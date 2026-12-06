@@ -1,7 +1,7 @@
 {
   "league": "gyfa_league_cup",
   "season": "october-december_2026",
-  "current_round": 8,
+  "current_round": 9,
   "teams": [
     {
       "name": "Eyimba",
@@ -5969,24 +5969,616 @@
       "away": "Shooting Stars",
       "date": "2026-12-06T16:00:00",
       "seconds_duration": 240,
-      "events": [],
-      "map": {}
+      "events": [
+        {
+          "fixture": "24",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Arshavin",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Arshavin",
+            "assist": "Aguero",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Aguero",
+            "assist": "Holuwatunmise",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Oluwafemi",
+            "out": "Arshavin"
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "sub",
+          "event": {
+            "side": "h",
+            "in": "S Ikemba",
+            "out": "Brainy"
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "sub",
+          "event": {
+            "side": "h",
+            "in": "Machala",
+            "out": "Ayotunde"
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "sub",
+          "event": {
+            "side": "h",
+            "in": "Brainy",
+            "out": "S Ikemba"
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Lino",
+            "out": "Oluwafemi"
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Dave",
+            "assist": "Bidex",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Arshavin",
+            "out": "Lino"
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Miizy",
+            "out": "Skipol"
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Skipol",
+            "out": "Miizy"
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Rowland",
+            "assist": "Bidex",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "yellow_card",
+          "event": {
+            "side": "a",
+            "player": "Arshavin"
+          }
+        },
+        {
+          "fixture": "24",
+          "name": "sub",
+          "event": {
+            "side": "h",
+            "in": "S Ikemba",
+            "out": "Brainy"
+          }
+        }
+      ],
+      "map": {
+        "goal": [
+          {
+            "side": "a",
+            "scorer": "Arshavin",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "a",
+            "scorer": "Arshavin",
+            "assist": "Aguero",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "a",
+            "scorer": "Aguero",
+            "assist": "Holuwatunmise",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "h",
+            "scorer": "Dave",
+            "assist": "Bidex",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "h",
+            "scorer": "Rowland",
+            "assist": "Bidex",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        ],
+        "sub": [
+          {
+            "side": "a",
+            "in": "Oluwafemi",
+            "out": "Arshavin"
+          },
+          {
+            "side": "h",
+            "in": "S Ikemba",
+            "out": "Brainy"
+          },
+          {
+            "side": "h",
+            "in": "Machala",
+            "out": "Ayotunde"
+          },
+          {
+            "side": "h",
+            "in": "Brainy",
+            "out": "S Ikemba"
+          },
+          {
+            "side": "a",
+            "in": "Lino",
+            "out": "Oluwafemi"
+          },
+          {
+            "side": "a",
+            "in": "Arshavin",
+            "out": "Lino"
+          },
+          {
+            "side": "a",
+            "in": "Miizy",
+            "out": "Skipol"
+          },
+          {
+            "side": "a",
+            "in": "Skipol",
+            "out": "Miizy"
+          },
+          {
+            "side": "h",
+            "in": "S Ikemba",
+            "out": "Brainy"
+          }
+        ],
+        "yellow_card": [
+          {
+            "side": "a",
+            "player": "Arshavin"
+          }
+        ]
+      }
     },
     "25": {
       "home": "Remo Stars",
       "away": "Rivers United",
       "date": "2026-12-06T16:45:00",
       "seconds_duration": 240,
-      "events": [],
-      "map": {}
+      "events": [
+        {
+          "fixture": "25",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Big Papa",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "yellow_card",
+          "event": {
+            "side": "h",
+            "player": "Emelu"
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "yellow_card",
+          "event": {
+            "side": "a",
+            "player": "Ajenifuja"
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Mr Dan",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Somto",
+            "assist": "Big Papa",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Lol",
+            "out": "Agbas"
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Nf",
+            "out": "Agbwoselusi"
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Sewenzy",
+            "assist": "Somto",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "yellow_card",
+          "event": {
+            "side": "h",
+            "player": "Sewenzy"
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "sub",
+          "event": {
+            "side": "h",
+            "in": "Aremu",
+            "out": "Emelu"
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "yellow_card",
+          "event": {
+            "side": "a",
+            "player": "Nf"
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Nf",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "25",
+          "name": "sub",
+          "event": {
+            "side": "h",
+            "in": "Jasperido",
+            "out": "Sewenzy"
+          }
+        }
+      ],
+      "map": {
+        "goal": [
+          {
+            "side": "h",
+            "scorer": "Big Papa",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "a",
+            "scorer": "Mr Dan",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "h",
+            "scorer": "Somto",
+            "assist": "Big Papa",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "h",
+            "scorer": "Sewenzy",
+            "assist": "Somto",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "a",
+            "scorer": "Nf",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        ],
+        "yellow_card": [
+          {
+            "side": "h",
+            "player": "Emelu"
+          },
+          {
+            "side": "a",
+            "player": "Ajenifuja"
+          },
+          {
+            "side": "h",
+            "player": "Sewenzy"
+          },
+          {
+            "side": "a",
+            "player": "Nf"
+          }
+        ],
+        "sub": [
+          {
+            "side": "a",
+            "in": "Lol",
+            "out": "Agbas"
+          },
+          {
+            "side": "a",
+            "in": "Nf",
+            "out": "Agbwoselusi"
+          },
+          {
+            "side": "h",
+            "in": "Aremu",
+            "out": "Emelu"
+          },
+          {
+            "side": "h",
+            "in": "Jasperido",
+            "out": "Sewenzy"
+          }
+        ]
+      }
     },
     "26": {
       "home": "Ikorodu United",
       "away": "Eyimba",
       "date": "2026-12-06T17:30:00",
       "seconds_duration": 240,
-      "events": [],
-      "map": {}
+      "events": [
+        {
+          "fixture": "26",
+          "name": "yellow_card",
+          "event": {
+            "side": "h",
+            "player": "Sodiq"
+          }
+        },
+        {
+          "fixture": "26",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Sodiq",
+            "assist": "Admoore",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "26",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Yerima",
+            "assist": "Oluwatoyin",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "26",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Obinna",
+            "out": "Oluwatoyin"
+          }
+        },
+        {
+          "fixture": "26",
+          "name": "yellow_card",
+          "event": {
+            "side": "a",
+            "player": "Oluwatobi"
+          }
+        },
+        {
+          "fixture": "26",
+          "name": "sub",
+          "event": {
+            "side": "h",
+            "in": "Mazeedah",
+            "out": "Admoore"
+          }
+        },
+        {
+          "fixture": "26",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Sheriff",
+            "out": "Obinna"
+          }
+        },
+        {
+          "fixture": "26",
+          "name": "yellow_card",
+          "event": {
+            "side": "a",
+            "player": "Jojo"
+          }
+        },
+        {
+          "fixture": "26",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Perspex",
+            "assist": "Keeper(Magnus)",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "26",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "C Benson",
+            "out": "Wire"
+          }
+        }
+      ],
+      "map": {
+        "yellow_card": [
+          {
+            "side": "h",
+            "player": "Sodiq"
+          },
+          {
+            "side": "a",
+            "player": "Oluwatobi"
+          },
+          {
+            "side": "a",
+            "player": "Jojo"
+          }
+        ],
+        "goal": [
+          {
+            "side": "h",
+            "scorer": "Sodiq",
+            "assist": "Admoore",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "a",
+            "scorer": "Yerima",
+            "assist": "Oluwatoyin",
+            "is_own_goal": false,
+            "is_penalty": false
+          },
+          {
+            "side": "a",
+            "scorer": "Perspex",
+            "assist": "Keeper(Magnus)",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        ],
+        "sub": [
+          {
+            "side": "a",
+            "in": "Obinna",
+            "out": "Oluwatoyin"
+          },
+          {
+            "side": "h",
+            "in": "Mazeedah",
+            "out": "Admoore"
+          },
+          {
+            "side": "a",
+            "in": "Sheriff",
+            "out": "Obinna"
+          },
+          {
+            "side": "a",
+            "in": "C Benson",
+            "out": "Wire"
+          }
+        ]
+      }
     },
     "27": {
       "home": "Shooting Stars",
@@ -16103,6 +16695,1146 @@
           "cleansheets": 1,
           "red_cards": 0,
           "yellow_cards": 15
+        }
+      ]
+    },
+    {
+      "players_stats": [
+        {
+          "name": "Jojo",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 1,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 4
+        },
+        {
+          "name": "Yerima",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 5,
+          "assists": 2,
+          "goals_and_assists": 7,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 3
+        },
+        {
+          "name": "Perspex",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 7,
+          "assists": 6,
+          "goals_and_assists": 13,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Ogbon",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 1,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Taiwo",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Eze",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 1,
+          "assists": 1,
+          "goals_and_assists": 2,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Obinna",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 3,
+          "assists": 2,
+          "goals_and_assists": 5,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Oluwatoyin",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 2,
+          "assists": 1,
+          "goals_and_assists": 3,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Bobby Kay",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Oluwafemi",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 1,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Sheriff",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Kenya",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Aguero",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 7,
+          "assists": 1,
+          "goals_and_assists": 8,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 5
+        },
+        {
+          "name": "Gattuso",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Holuwatunmise",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 1,
+          "assists": 2,
+          "goals_and_assists": 3,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Don Mayor",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Cambiasso",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Arshavin",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 2,
+          "assists": 3,
+          "goals_and_assists": 5,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Ifeanyi",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Lino",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 3,
+          "assists": 2,
+          "goals_and_assists": 5,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Fortune",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 3
+        },
+        {
+          "name": "Fryo",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Skipol",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 3,
+          "assists": 3,
+          "goals_and_assists": 6,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Rowland",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 3,
+          "assists": 0,
+          "goals_and_assists": 3,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Bidex",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 1,
+          "assists": 3,
+          "goals_and_assists": 4,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Famous",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "S Ikemba",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 2,
+          "assists": 0,
+          "goals_and_assists": 2,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Dave",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 3,
+          "assists": 0,
+          "goals_and_assists": 3,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Ayotunde",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 0,
+          "assists": 2,
+          "goals_and_assists": 2,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Akins",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 2,
+          "assists": 0,
+          "goals_and_assists": 2,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Tommy",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Ikenga",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Brainy",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 1,
+          "assists": 1,
+          "goals_and_assists": 2,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 4
+        },
+        {
+          "name": "Machala",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Irregular",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals": 0,
+          "assists": 1,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Mazeedah",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 2,
+          "assists": 0,
+          "goals_and_assists": 2,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 3
+        },
+        {
+          "name": "Victor",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 0,
+          "assists": 1,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Wire",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "C Benson",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Honourable",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Damdigit",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Uneke",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 5,
+          "assists": 4,
+          "goals_and_assists": 9,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Admoore",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 2,
+          "assists": 4,
+          "goals_and_assists": 6,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 4
+        },
+        {
+          "name": "Tiwatope",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Tm",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 0,
+          "assists": 1,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Sodiq",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 8,
+          "assists": 3,
+          "goals_and_assists": 11,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Solo B",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Bubu",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Sewenzy",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 6,
+          "assists": 5,
+          "goals_and_assists": 11,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Kunle",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Somto",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 4,
+          "assists": 2,
+          "goals_and_assists": 6,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 3
+        },
+        {
+          "name": "Emelu",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 3,
+          "assists": 4,
+          "goals_and_assists": 7,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Bj Hunter",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Noah",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Latino",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 1,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Big Papa",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 1,
+          "assists": 3,
+          "goals_and_assists": 4,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Olah",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Muntaka",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 10,
+          "assists": 1,
+          "goals_and_assists": 11,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Sir Shigo",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Jasperido",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 2,
+          "assists": 1,
+          "goals_and_assists": 3,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Mr Dan",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 2,
+          "assists": 0,
+          "goals_and_assists": 2,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Aremu",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals": 8,
+          "assists": 1,
+          "goals_and_assists": 9,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Cb",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 1,
+          "assists": 1,
+          "goals_and_assists": 2,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Kimpembe",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 1,
+          "assists": 1,
+          "goals_and_assists": 2,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 3
+        },
+        {
+          "name": "Nf",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 5
+        },
+        {
+          "name": "Darah",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 0,
+          "assists": 1,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Agbwoselusi",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 1,
+          "assists": 0,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Agbas",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Eheleodu",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 1,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Adufe",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 5,
+          "assists": 0,
+          "goals_and_assists": 5,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 2
+        },
+        {
+          "name": "Ajenifuja",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 0,
+          "assists": 4,
+          "goals_and_assists": 4,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 3
+        },
+        {
+          "name": "Miizy",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 1
+        },
+        {
+          "name": "Lol",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        },
+        {
+          "name": "Oluwatobi",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals": 0,
+          "assists": 0,
+          "goals_and_assists": 0,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 3
+        },
+        {
+          "name": "Kay",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals": 0,
+          "assists": 1,
+          "goals_and_assists": 1,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 0
+        }
+      ],
+      "team_stats": [
+        {
+          "name": "Eyimba",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals_scored": 21,
+          "goals_conceded": 17,
+          "goals_difference": 4,
+          "cleansheets": 0,
+          "red_cards": 1,
+          "yellow_cards": 18
+        },
+        {
+          "name": "Shooting Stars",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "loses": 2,
+          "goals_scored": 18,
+          "goals_conceded": 22,
+          "goals_difference": -4,
+          "cleansheets": 1,
+          "red_cards": 0,
+          "yellow_cards": 19
+        },
+        {
+          "name": "Abia Warriors",
+          "points": 3,
+          "played": 9,
+          "wins": 0,
+          "draws": 3,
+          "loses": 6,
+          "goals_scored": 13,
+          "goals_conceded": 27,
+          "goals_difference": -14,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 10
+        },
+        {
+          "name": "Ikorodu United",
+          "points": 11,
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "loses": 4,
+          "goals_scored": 20,
+          "goals_conceded": 17,
+          "goals_difference": 3,
+          "cleansheets": 0,
+          "red_cards": 0,
+          "yellow_cards": 19
+        },
+        {
+          "name": "Remo Stars",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "loses": 1,
+          "goals_scored": 30,
+          "goals_conceded": 15,
+          "goals_difference": 15,
+          "cleansheets": 2,
+          "red_cards": 1,
+          "yellow_cards": 15
+        },
+        {
+          "name": "Rivers United",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "loses": 4,
+          "goals_scored": 19,
+          "goals_conceded": 23,
+          "goals_difference": -4,
+          "cleansheets": 1,
+          "red_cards": 0,
+          "yellow_cards": 17
         }
       ]
     }
