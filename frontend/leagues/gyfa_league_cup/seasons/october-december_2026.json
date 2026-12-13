@@ -1,7 +1,7 @@
 {
   "league": "gyfa_league_cup",
   "season": "october-december_2026",
-  "current_round": 9,
+  "current_round": 10,
   "teams": [
     {
       "name": "Eyimba",
@@ -6585,7 +6585,85 @@
       "away": "Ikorodu United",
       "date": "2026-12-13T16:00:00",
       "seconds_duration": 240,
-      "events": [],
+      "events": [
+        {
+          "fixture": "27",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Aguero",
+            "assist": "Skipol",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "27",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Aguero",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "27",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Aguero",
+            "assist": "Arshavin",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "27",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Holuwatunmise",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "27",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Mazeedah",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "27",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Arshavin",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "27",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Sodiq",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        }
+      ],
       "map": {}
     },
     "28": {
@@ -6593,7 +6671,129 @@
       "away": "Remo Stars",
       "date": "2026-12-13T16:45:00",
       "seconds_duration": 240,
-      "events": [],
+      "events": [
+        {
+          "fixture": "28",
+          "name": "yellow_card",
+          "event": {
+            "side": "h",
+            "player": "Jojo"
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "yellow_card",
+          "event": {
+            "side": "h",
+            "player": "Eze"
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "yellow_card",
+          "event": {
+            "side": "h",
+            "player": "Ifeanyi"
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Jasperido",
+            "out": "Sewenzy"
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Jasperido",
+            "assist": "Muntaka",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "yellow_card",
+          "event": {
+            "side": "a",
+            "player": "Olah"
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Muntaka",
+            "assist": "Emelu",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "sub",
+          "event": {
+            "side": "h",
+            "in": "Bobby Kay",
+            "out": "Yerima"
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Noah",
+            "out": "Muntaka"
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Big Papa",
+            "out": "Somto"
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "sub",
+          "event": {
+            "side": "a",
+            "in": "Aremu",
+            "out": "Emelu"
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Jasperido",
+            "assist": "Big Papa",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "28",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Aremu",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        }
+      ],
       "map": {}
     },
     "29": {
@@ -6601,7 +6801,84 @@
       "away": "Abia Warriors",
       "date": "2026-12-13T17:30:00",
       "seconds_duration": 240,
-      "events": [],
+      "events": [
+        {
+          "fixture": "29",
+          "name": "goal",
+          "event": {
+            "side": "h",
+            "scorer": "Adufe",
+            "assist": "Akins",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "29",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Rowland",
+            "assist": "",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "29",
+          "name": "yellow_card",
+          "event": {
+            "side": "a",
+            "player": "Brainy"
+          }
+        },
+        {
+          "fixture": "29",
+          "name": "yellow_card",
+          "event": {
+            "side": "h",
+            "player": "Darah"
+          }
+        },
+        {
+          "fixture": "29",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Dave",
+            "assist": "Famous",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "29",
+          "name": "yellow_card",
+          "event": {
+            "side": "h",
+            "player": "Adufe"
+          }
+        },
+        {
+          "fixture": "29",
+          "name": "goal",
+          "event": {
+            "side": "a",
+            "scorer": "Famous",
+            "assist": "Ayotunde",
+            "is_own_goal": false,
+            "is_penalty": false
+          }
+        },
+        {
+          "fixture": "29",
+          "name": "yellow_card",
+          "event": {
+            "side": "a",
+            "player": "Ayotunde"
+          }
+        }
+      ],
       "map": {}
     }
   },
@@ -17837,6 +18114,10 @@
           "yellow_cards": 17
         }
       ]
+    },
+    {
+      "players_stats": [],
+      "team_stats": []
     }
   ]
 }
